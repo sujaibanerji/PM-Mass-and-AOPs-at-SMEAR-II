@@ -1,0 +1,64 @@
+{
+  "status": "passed",
+  "cloud_execution_verified": false,
+  "analysis_rerun": false,
+  "archives": {
+    "codes": {
+      "filename": "codes.zip",
+      "bytes": 3153442,
+      "sha256": "c1275b1ed1eca59a24e699d69be139b4862e64d30b9e0794b10b7f03ac2edc1f",
+      "url": "https://zenodo.org/records/25583890/files/codes.zip?download=1",
+      "doi": "10.5281/zenodo.25583890",
+      "crc": "passed",
+      "matches_tested_sha256": true,
+      "md5": "1d0aff02e78de817d10a28e9193f470b",
+      "members": 244
+    },
+    "data": {
+      "filename": "data.zip",
+      "bytes": 455308859,
+      "sha256": "618f225b31cd871d84a979209ece184f89b075b3268fded887c6ca177894880e",
+      "url": "https://zenodo.org/records/25583934/files/data.zip?download=1",
+      "doi": "10.5281/zenodo.25583934",
+      "crc": "passed",
+      "matches_tested_sha256": true,
+      "md5": "dc63f261f83fe1c64e72a3eb4b7ba811",
+      "members": 597,
+      "six_tables": [
+        {
+          "path": "Evidence-Resolution/measurement-sensitivity/results/year_contrasts.csv",
+          "rows": 660,
+          "sha256": "5a131b229abe8dab8f026b83a633115a3f80f944e1386c5389378025ca077f0b"
+        },
+        {
+          "path": "Evidence-Resolution/measurement-sensitivity/results/year_descriptives.csv",
+          "rows": 440,
+          "sha256": "17e1fdffd0cdd822bd3980b4b5166efe3e5019763d7983fa3a89f6bd955a68f2"
+        },
+        {
+          "path": "Evidence-Resolution/measurement-sensitivity/results/year_paired_shifts.csv",
+          "rows": 660,
+          "sha256": "2cba71743869d97dc83bc6909fd81edbe9451308c299447a2ae3d7fbf3f25bf2"
+        },
+        {
+          "path": "Evidence-Resolution/sensitivity-checks/year_subset_all_pair_contrasts.csv",
+          "rows": 1500,
+          "sha256": "c29981bd8cd4e0ab57176fc59dff9a4de08823b225101e8d94f2abd3d31c779d"
+        },
+        {
+          "path": "Evidence-Resolution/sensitivity-checks/year_subset_category_descriptives.csv",
+          "rows": 1000,
+          "sha256": "65c6cfa43cedbda710eeee9afb3233d97c7a1477e3ffcc1367591c6203e4f96b"
+        },
+        {
+          "path": "Evidence-Resolution/sensitivity-checks/year_subset_direct_d_minus_p.csv",
+          "rows": 250,
+          "sha256": "213f5f4c3344c27f00edb232fb4ffe49c8a262e64d003c69afce1d562c83d347"
+        }
+      ]
+    }
+  },
+  "sources": "Public Zenodo files downloaded with release_io.prepare in an empty local working directory.",
+  "verified_utc": "2026-12-23T23:30:26+00:00",
+  "seconds": 84.0
+}

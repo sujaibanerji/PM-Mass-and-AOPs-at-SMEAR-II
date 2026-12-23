@@ -1,0 +1,218 @@
+{
+  "package": "paper-III-revision-3",
+  "status": "passed",
+  "historical_recomputed": false,
+  "raw_instrument_reprocessing": false,
+  "cloud_verification": false,
+  "main_figures": 7,
+  "supplementary_figures": 3,
+  "current_rows": 6463,
+  "earlier_sensitivity_rows": 4510,
+  "data_sha256": "618f225b31cd871d84a979209ece184f89b075b3268fded887c6ca177894880e",
+  "codes_sha256": "c1275b1ed1eca59a24e699d69be139b4862e64d30b9e0794b10b7f03ac2edc1f",
+  "results_sha256": "4147f31bacad2ead6130e19c459833bef79111309cc7ff09e9e7681ee741289a",
+  "results_zip": "results.zip",
+  "verified_utc": "2026-12-23T22:27:14+00:00",
+  "python": "3.13.5",
+  "platform": "Windows",
+  "libraries": {
+    "numpy": "2.4.6",
+    "pandas": "3.0.3",
+    "scipy": "1.18.0",
+    "matplotlib": "3.11.0",
+    "Pillow": "13.0.0",
+    "openpyxl": "3.1.5"
+  },
+  "workers": 4,
+  "driver_duration_seconds": 388.18,
+  "default_analysis": "Offline command-line launch using the exact paired ZIPs",
+  "data_files": 597,
+  "code_files": 244,
+  "processed_metric_rows": 216715,
+  "p1": {
+    "interval_id": "row_1028",
+    "start": "2011-04-15T08:13:00+02:00",
+    "end": "2011-04-18T08:27:00+02:00",
+    "elapsed_minutes": 4334.0,
+    "valid_minutes": 3914.0,
+    "valid_bins": 66,
+    "complete_60_min_bins": 64,
+    "coverage_fraction": 0.9030918320258422,
+    "first_valid_bin_minutes": 47.0,
+    "last_valid_bin_minutes": 27.0,
+    "excluded_bins": 7,
+    "excluded_bin_starts": [
+      "2011-04-17T11:00:00+02:00",
+      "2011-04-17T23:00:00+02:00",
+      "2011-04-18T00:00:00+02:00",
+      "2011-04-18T01:00:00+02:00",
+      "2011-04-18T02:00:00+02:00",
+      "2011-04-18T04:00:00+02:00",
+      "2011-04-18T06:00:00+02:00"
+    ],
+    "coefficients_per_megametre": {
+      "PM1": {
+        "sca550": 5.388480834695961,
+        "abs520": 1.560504668369954
+      },
+      "PM10": {
+        "sca550": 7.809468116249365,
+        "abs520": 1.6872739578436375
+      },
+      "PM1-10": {
+        "sca550": 2.420987281553404,
+        "abs520": 0.1267692894736836
+      }
+    }
+  },
+  "earlier_tables": [
+    {
+      "file": "year_contrasts.csv",
+      "rows": 660,
+      "byte_identical": true,
+      "equivalent_numeric_strings": 0,
+      "reference_sha256": "5a131b229abe8dab8f026b83a633115a3f80f944e1386c5389378025ca077f0b",
+      "generated_sha256": "5a131b229abe8dab8f026b83a633115a3f80f944e1386c5389378025ca077f0b"
+    },
+    {
+      "file": "year_descriptives.csv",
+      "rows": 440,
+      "byte_identical": true,
+      "equivalent_numeric_strings": 0,
+      "reference_sha256": "17e1fdffd0cdd822bd3980b4b5166efe3e5019763d7983fa3a89f6bd955a68f2",
+      "generated_sha256": "17e1fdffd0cdd822bd3980b4b5166efe3e5019763d7983fa3a89f6bd955a68f2"
+    },
+    {
+      "file": "year_paired_shifts.csv",
+      "rows": 660,
+      "byte_identical": true,
+      "equivalent_numeric_strings": 0,
+      "reference_sha256": "2cba71743869d97dc83bc6909fd81edbe9451308c299447a2ae3d7fbf3f25bf2",
+      "generated_sha256": "2cba71743869d97dc83bc6909fd81edbe9451308c299447a2ae3d7fbf3f25bf2"
+    },
+    {
+      "file": "year_subset_all_pair_contrasts.csv",
+      "rows": 1500,
+      "byte_identical": true,
+      "equivalent_numeric_strings": 0,
+      "reference_sha256": "c29981bd8cd4e0ab57176fc59dff9a4de08823b225101e8d94f2abd3d31c779d",
+      "generated_sha256": "c29981bd8cd4e0ab57176fc59dff9a4de08823b225101e8d94f2abd3d31c779d"
+    },
+    {
+      "file": "year_subset_category_descriptives.csv",
+      "rows": 1000,
+      "byte_identical": true,
+      "equivalent_numeric_strings": 0,
+      "reference_sha256": "65c6cfa43cedbda710eeee9afb3233d97c7a1477e3ffcc1367591c6203e4f96b",
+      "generated_sha256": "65c6cfa43cedbda710eeee9afb3233d97c7a1477e3ffcc1367591c6203e4f96b"
+    },
+    {
+      "file": "year_subset_direct_d_minus_p.csv",
+      "rows": 250,
+      "byte_identical": true,
+      "equivalent_numeric_strings": 0,
+      "reference_sha256": "213f5f4c3344c27f00edb232fb4ffe49c8a262e64d003c69afce1d562c83d347",
+      "generated_sha256": "213f5f4c3344c27f00edb232fb4ffe49c8a262e64d003c69afce1d562c83d347"
+    }
+  ],
+  "current_tables": [
+    {
+      "file": "aop_common_month_comparisons.csv",
+      "rows": 126,
+      "byte_identical": true,
+      "equivalent_numeric_strings": 0,
+      "reference_sha256": "45ea75d0f6021094eebf99f316245cb24e91d357ff56ac5a761a727bb70d0570",
+      "generated_sha256": "45ea75d0f6021094eebf99f316245cb24e91d357ff56ac5a761a727bb70d0570"
+    },
+    {
+      "file": "aop_focused_bootstrap.csv",
+      "rows": 1680,
+      "byte_identical": true,
+      "equivalent_numeric_strings": 0,
+      "reference_sha256": "f1c05e6d098ffc9fd5a0fe3c8eb60b04f57b7ef10bd65807779a95d3952a501d",
+      "generated_sha256": "f1c05e6d098ffc9fd5a0fe3c8eb60b04f57b7ef10bd65807779a95d3952a501d"
+    },
+    {
+      "file": "aop_focused_comparisons.csv",
+      "rows": 147,
+      "byte_identical": true,
+      "equivalent_numeric_strings": 0,
+      "reference_sha256": "4bc58bf9193a7bf3e96a411dc248aa0b079928393a9ff8c4a1281b1e4c9ca0fa",
+      "generated_sha256": "4bc58bf9193a7bf3e96a411dc248aa0b079928393a9ff8c4a1281b1e4c9ca0fa"
+    },
+    {
+      "file": "measurement_year_contrasts.csv",
+      "rows": 660,
+      "byte_identical": true,
+      "equivalent_numeric_strings": 0,
+      "reference_sha256": "e1a870cae4747ec2e1c35b64afbe8165b745cd78caa4c2c8a2368f9103f8d62e",
+      "generated_sha256": "e1a870cae4747ec2e1c35b64afbe8165b745cd78caa4c2c8a2368f9103f8d62e"
+    },
+    {
+      "file": "measurement_year_descriptives.csv",
+      "rows": 440,
+      "byte_identical": true,
+      "equivalent_numeric_strings": 0,
+      "reference_sha256": "0221e53b713c87fd9a2ad12417ac3b52156e49144ba6010bf4a90ba1abbf025d",
+      "generated_sha256": "0221e53b713c87fd9a2ad12417ac3b52156e49144ba6010bf4a90ba1abbf025d"
+    },
+    {
+      "file": "measurement_year_paired_shifts.csv",
+      "rows": 660,
+      "byte_identical": true,
+      "equivalent_numeric_strings": 0,
+      "reference_sha256": "4504a494d8b8e67668393015b4142a4ea174ce2685ad48204b9dcaece4766ac9",
+      "generated_sha256": "4504a494d8b8e67668393015b4142a4ea174ce2685ad48204b9dcaece4766ac9"
+    },
+    {
+      "file": "year_subset_all_pair_contrasts.csv",
+      "rows": 1500,
+      "byte_identical": true,
+      "equivalent_numeric_strings": 0,
+      "reference_sha256": "5ce9e22c989f6970b11343e96067bf6d57f65531cfebaea925d02236db72a178",
+      "generated_sha256": "5ce9e22c989f6970b11343e96067bf6d57f65531cfebaea925d02236db72a178"
+    },
+    {
+      "file": "year_subset_category_descriptives.csv",
+      "rows": 1000,
+      "byte_identical": true,
+      "equivalent_numeric_strings": 0,
+      "reference_sha256": "e78c24d3a6dc08ffa7c00952c07e6d0101ee79b58c79b16073ceec59299ca82e",
+      "generated_sha256": "e78c24d3a6dc08ffa7c00952c07e6d0101ee79b58c79b16073ceec59299ca82e"
+    },
+    {
+      "file": "year_subset_direct_d_minus_p.csv",
+      "rows": 250,
+      "byte_identical": true,
+      "equivalent_numeric_strings": 0,
+      "reference_sha256": "09ff676516a87944098e35e339570ebac7ef79dd1e41bf081427b4c745d7ea72",
+      "generated_sha256": "09ff676516a87944098e35e339570ebac7ef79dd1e41bf081427b4c745d7ea72"
+    }
+  ],
+  "supporting_csv_tables_compared": 39,
+  "supporting_csv_byte_identical": 30,
+  "supporting_csv_equivalent_numeric_strings": 0,
+  "png_sha256_matching_previous_local_run": {
+    "1": "371f2740e6759dc201372370c6d8bdea045b26a6ac9da7889215e0bfdd0d8f2d",
+    "2": "56f5f579811cc1eb75c21f26350175854e053978962e0ec2643f1176063af52f",
+    "3": "7e687c720d5da1a381b628026edaf7e51f74dc48a461f40f30cd4741e91367ff",
+    "4": "24838dd1567746d211824a155b7fcf48ec2732dc46e918730630030f6404ed49",
+    "5": "00b0984ff74ced52b15ac7a5003ca6276e1d95b03ac31f9a2a4655cd9a08a2cf",
+    "6": "4d458b75fc24420c158c7282076cf7819603513bd9a03670ab96f94a1c6502a9",
+    "7": "39f401498577838576c8113645e73526ab56e864324e684a2251783611b67d68",
+    "S1": "d9bcd811c5a0efa9d0f2de486fca19292296829f9530cc36ece0bc0d9c156216",
+    "S2": "e61f9f4cee0356f3abf9ec41e90458cc8d0d6fed71f822a7936fa3c1dbc65e48",
+    "S3": "e651dbdf13a32af10fd68ae9d4c489b7bb5deca826f4c37a2222f4ab4f8fe7e6"
+  },
+  "download_file_count": 106,
+  "gallery_link_targets_checked": 33,
+  "unit_tests_passed": 20,
+  "interface_checks": "The notebook cell ran with real widgets and a simulated completed job. Local Voilà served the full results ZIP, verification record and 20 plot files from the actual offline run at all 22 download links. Responses matched file bytes. Three non-result fixtures were denied.",
+  "limitations": [
+    "No public Binder build or cloud run.",
+    "No instrument recalibration or separate Julia rerun.",
+    "The earlier daily P1 data and full screening history are unavailable.",
+    "The optional historical recomputation was not requested in this run."
+  ],
+  "supporting_note": "The 9 record-linkage CSVs passed the parsed comparison. Their file bytes differ from the reference files. All 39 supporting CSVs and both sets of primary comparisons matched the prior local run."
+}

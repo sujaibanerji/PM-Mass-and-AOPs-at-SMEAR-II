@@ -1,0 +1,29 @@
+{
+  "repository": "sujaibanerji/PM-Mass-and-AOPs-at-SMEAR-II",
+  "release_tag": null,
+  "actual_commit_sha": null,
+  "cloud_execution_verified": false,
+  "binder_url": null,
+  "absorption_wavelength_nm": 520,
+  "mac_wavelength_nm": 520,
+  "ssa_wavelength_nm": 550,
+  "release_id": "paper-III-revision-3",
+  "local_revision": "Paper III • Revision 3",
+  "publication_state": "zenodo_downloads_verified",
+  "main_figures": 7,
+  "supplementary_figures": 3,
+  "archives": {
+    "codes": {
+      "filename": "codes.zip",
+      "bytes": 3153442,
+      "sha256": "c1275b1ed1eca59a24e699d69be139b4862e64d30b9e0794b10b7f03ac2edc1f",
+      "url": "https://zenodo.org/records/25583890/files/codes.zip?download=1"
+    },
+    "data": {
+      "filename": "data.zip",
+      "bytes": 455308859,
+      "sha256": "618f225b31cd871d84a979209ece184f89b075b3268fded887c6ca177894880e",
+      "url": "https://zenodo.org/records/25583934/files/data.zip?download=1"
+    }
+  }
+}
