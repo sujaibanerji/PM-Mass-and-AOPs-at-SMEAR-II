@@ -2,6 +2,12 @@
 
 **Behavior of aerosol particles during dust- and pollen-affected time periods in southern Finland**
 
+[**Launch the verified analysis on Binder**](https://mybinder.org/v2/gh/sujaibanerji/PM-Mass-and-AOPs-at-SMEAR-II/b89f0a12779c7f7e65f3d430a0b6f748176b167d?urlpath=voila/render/One_click.ipynb)
+
+Keep the tab open. The notebook starts automatically and retrieves the two published archives from Zenodo. When **Verification finished** appears, select **Download results.zip**. Extract the ZIP and open **index.html** to browse the figures and tables. Download your results before leaving the session.
+
+The verified run took 4 min 25 s for the analysis, plus build, startup and download time. Run times vary with server availability. If a launch fails, try the same link later or use the local instructions below.
+
 This notebook runs the revised Python analysis using two specific Zenodo deposits.
 
 | Archive | DOI | File size |
@@ -47,14 +53,14 @@ A successful run ends with a zero exit code and writes **review/results.zip**. O
 * Figures 1–4 show whiskers at the 5th and 95th percentiles. Figures 5–7 use the numerical inputs of archived Figures 6–8. The earlier workflow diagram is omitted. Supplementary Figures S1–S3 retain their numbering. Plots precede final manuscript typesetting.
 * The run starts from processed measurements, eligibility flags and archived inputs. It cannot independently verify calibration, original note classification or particle origin. The microscopy check covers arithmetic. Historical reconstruction has the limits described in the README inside codes.zip. No separate Julia run is claimed.
 
-## Verification and hosted deployment
+## Hosted verification
 
-ZENODO-VERIFICATION.json documents the public archive check. The launcher fetched both files into an empty working directory. Their hashes matched the pair used for the earlier offline analysis in LOCAL-VERIFICATION.json. The two records cover different tests. Hosted Binder execution remains unverified.
+On 24 December 2026, MyBinder built the [tested commit](https://github.com/sujaibanerji/PM-Mass-and-AOPs-at-SMEAR-II/tree/b89f0a12779c7f7e65f3d430a0b6f748176b167d), passed all 23 build tests and launched the revised analysis in Voilà on a Linux server. The link above always requests this commit. All ten analysis jobs finished successfully. The browser displayed seven main figures and three supplementary figures. The downloaded archive contained the verified results.
 
-1. Put the **contents** of this directory at the root of the Binder repository. Include the hidden .binder folder. Preserve Unix line endings and the executable bit on .binder/postBuild. If needed, use `git update-index --chmod=+x .binder/postBuild`. Exclude input archives, generated results and local environments.
-2. Build from the new immutable commit. In the Binder launch form, choose URL and enter `voila/render/One_click.ipynb` as described in the [Voilà deployment guide](https://voila.readthedocs.io/en/stable/deploy.html#deployment-on-binder). In a regular Jupyter session, open One_click.ipynb and run the code cell once. The default download links assume the notebook is at the Jupyter server root. For standalone local use, start.py selects the appropriate file route.
-3. Verify a fresh hosted run, the two archive digests, the downloaded report and all figures before distributing a new launch link. A local verification record alone cannot establish that the hosting service has enough memory, disk space or running time.
+We compared all 68 CSV tables with the local run, including four compressed tables. After decompression, 23 files were byte identical, 40 differed only in line endings and five contained rounding differences. The largest absolute numerical difference was 1.78 × 10⁻¹⁵, within the comparison tolerance of 10⁻¹². The ten PNG figures matched pixel for pixel.
+
+[Hosted verification](HOSTED-VERIFICATION.json) documents the browser run and the independent output comparison. The launcher writes the same default cloud flag on every platform because it cannot verify its own hosting environment. The separate [Zenodo check](ZENODO-VERIFICATION.json) and [local check](LOCAL-VERIFICATION.json) document earlier tests. The hosted check covers the complete revised Python workflow from processed measurements. The optional earlier r6 recalculation was excluded.
 
 ## Run the launcher tests
 
-From the extracted Binder directory, run `python -B -m unittest discover -v`. The tests cover the user interface state, filenames, download routes, selected safety checks and figure numbering. The full scientific check requires the paired archives and is separate from the unit tests.
+After installing the interface packages, run `python -B -m unittest discover -v` from the extracted Binder directory. The tests cover the user interface state, filenames, download routes, selected safety checks and figure numbering. The full scientific check requires the paired archives and is separate from the unit tests.

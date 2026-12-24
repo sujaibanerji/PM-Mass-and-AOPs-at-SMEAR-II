@@ -1,0 +1,186 @@
+{
+  "checked_at": "2026-12-24T00:29:48+00:00",
+  "github_commit": "b89f0a12779c7f7e65f3d430a0b6f748176b167d",
+  "results_zip_sha256": "fb0644240adbedc07ab79d2e54e4e1060d2667eba120710f9d402a36e88d5b1e",
+  "official_input_codes": "c1275b1ed1eca59a24e699d69be139b4862e64d30b9e0794b10b7f03ac2edc1f",
+  "official_input_data": "618f225b31cd871d84a979209ece184f89b075b3268fded887c6ca177894880e",
+  "platform": "Linux",
+  "python": "3.13.18",
+  "packages": {
+    "numpy": "2.4.6",
+    "pandas": "3.0.3",
+    "scipy": "1.18.0",
+    "matplotlib": "3.11.0",
+    "Pillow": "13.0.0",
+    "openpyxl": "3.1.5"
+  },
+  "runtime_seconds": 264.71,
+  "jobs": {
+    "measurement_years": {
+      "returncode": 0,
+      "seconds": 24.6
+    },
+    "sensitivity": {
+      "returncode": 0,
+      "seconds": 36.07
+    },
+    "hourly": {
+      "returncode": 0,
+      "seconds": 3.7
+    },
+    "s15_1": {
+      "returncode": 0,
+      "seconds": 2.1
+    },
+    "s15_2": {
+      "returncode": 0,
+      "seconds": 9.61
+    },
+    "pollen": {
+      "returncode": 0,
+      "seconds": 0.26
+    },
+    "figures_1_to_4": {
+      "returncode": 0,
+      "seconds": 10.59
+    },
+    "replay": {
+      "returncode": 0,
+      "seconds": 49.19
+    },
+    "measurement_mass": {
+      "returncode": 0,
+      "seconds": 57.27
+    },
+    "absorption520": {
+      "returncode": 0,
+      "seconds": 64.4
+    }
+  },
+  "historical_requested": false,
+  "raw_instrument_reprocessing": false,
+  "hourly_rows": 216715,
+  "figures": {
+    "1": {
+      "pixel_identical": true,
+      "size": [
+        2711,
+        2775
+      ],
+      "sha256": "4a180919d4beb98a82433007604a9251b0c96955378d948a8660fb5f216a5f2b"
+    },
+    "2": {
+      "pixel_identical": true,
+      "size": [
+        2711,
+        1865
+      ],
+      "sha256": "4857997a63af74f64bde2b0f126b6b990e95e6e0dc8e873acba409248fc879e1"
+    },
+    "3": {
+      "pixel_identical": true,
+      "size": [
+        2711,
+        2005
+      ],
+      "sha256": "ae02a7e42e1b5b41c22f196f37408cad69e5be9b1cdbccf96f28abc7e28c47e5"
+    },
+    "4": {
+      "pixel_identical": true,
+      "size": [
+        2711,
+        3090
+      ],
+      "sha256": "6ddc4b5dec5ef79e16ac799b04dfa55fb18e966e4bf9e7ccf48b42c65c3e115b"
+    },
+    "5": {
+      "pixel_identical": true,
+      "size": [
+        2520,
+        1715
+      ],
+      "sha256": "1de091494411840907c6940486c1ae5da08e130226874731ae551d05ef7dff95"
+    },
+    "6": {
+      "pixel_identical": true,
+      "size": [
+        2711,
+        3343
+      ],
+      "sha256": "4e305a6c6ea75b301f22b6650df76e7aa25114de0c846fa6738a8f05dd08a1ad"
+    },
+    "7": {
+      "pixel_identical": true,
+      "size": [
+        2711,
+        2310
+      ],
+      "sha256": "69f0e642ecc253fc17fc86aed55dcb39f98e34e829a844963ee77ce6ff700068"
+    },
+    "S1": {
+      "pixel_identical": true,
+      "size": [
+        2160,
+        1350
+      ],
+      "sha256": "b5cfc249a49c564d2285f324f883ee0d9ec49e93693c643790deda64ba530f11"
+    },
+    "S2": {
+      "pixel_identical": true,
+      "size": [
+        2160,
+        2160
+      ],
+      "sha256": "afcb95a2e163a8622f6d7fa1c8334769480e2ddd7188e0d133443ca833f1b4e0"
+    },
+    "S3": {
+      "pixel_identical": true,
+      "size": [
+        2160,
+        1560
+      ],
+      "sha256": "70c9594cda5cca8e8717b89675774166854410a5a5dddbefbe400bf2834986f3"
+    }
+  },
+  "scope": "Revised analysis from processed data with the published reference tables and saved plot inputs. Separate historical runs are outside this comparison.",
+  "gallery_targets": 33,
+  "table_count": 68,
+  "exact_tables": 23,
+  "pixel_matched_figures": 10,
+  "table_status": "passed",
+  "reference_checks": {
+    "regenerated": {
+      "tables": 6,
+      "rows": 4510,
+      "byte_equal": 0
+    },
+    "current": {
+      "tables": 9,
+      "rows": 6463,
+      "byte_equal": 0
+    }
+  },
+  "binder_url": "https://mybinder.org/v2/gh/sujaibanerji/PM-Mass-and-AOPs-at-SMEAR-II/b89f0a12779c7f7e65f3d430a0b6f748176b167d?urlpath=voila/render/One_click.ipynb",
+  "public_commit": "https://github.com/sujaibanerji/PM-Mass-and-AOPs-at-SMEAR-II/tree/b89f0a12779c7f7e65f3d430a0b6f748176b167d",
+  "browser_observations": {
+    "provider": "2i2c",
+    "build_tests_passed": 23,
+    "automatic_start": true,
+    "displayed_loaded_figures": 10,
+    "verification_finished": true,
+    "download_succeeded": true
+  },
+  "method": "Each CSV was compared after decompressing any gzip wrapper. For cells with different text, the numerical comparison used an absolute and relative tolerance of 1e-12. Row order and field counts were preserved. All 10 decoded PNG images were compared in RGB. No assertion is made about PDF file byte equality.",
+  "comparison_summary": {
+    "table_categories": {
+      "line endings": 40,
+      "numeric comparison": 5,
+      "identical": 23
+    },
+    "maximum_absolute_difference": 1.7763568394002505e-15,
+    "changed_numeric_cells": 624,
+    "total_files": 106
+  },
+  "status": "passed",
+  "verification_note": "The bundled launch code writes cloud_verification=false on all systems because it cannot attest to its own host. This separate record documents the hosted session, the downloaded file and the independent comparison with the local run."
+}
