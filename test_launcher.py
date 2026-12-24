@@ -18,7 +18,7 @@ class LauncherTests(unittest.TestCase):
                 safe_parts(name)
 
     def test_hash_or_size_mismatch(self):
-        with tempfile.TemporaryDirectory(dir=Path(__file__).resolve().parent.parent) as d:
+        with tempfile.TemporaryDirectory() as d:
             p=Path(d)/'archive.zip'
             p.write_bytes(b'not a zip')
             for record in [dict(bytes=1,sha256='0'*64), dict(bytes=p.stat().st_size,sha256='0'*64)]:
@@ -26,7 +26,7 @@ class LauncherTests(unittest.TestCase):
                     check_archive(p,record)
 
     def test_safe_extract_and_crc(self):
-        with tempfile.TemporaryDirectory(dir=Path(__file__).resolve().parent.parent) as d:
+        with tempfile.TemporaryDirectory() as d:
             root=Path(d); p=root/'ok.zip'
             with zipfile.ZipFile(p,'w') as z:
                 z.writestr('one/file.txt','example')
@@ -36,7 +36,7 @@ class LauncherTests(unittest.TestCase):
                 safe_extract(p,root/'out')
 
     def test_reject_symlink(self):
-        with tempfile.TemporaryDirectory(dir=Path(__file__).resolve().parent.parent) as d:
+        with tempfile.TemporaryDirectory() as d:
             root=Path(d); p=root/'bad.zip'
             info=zipfile.ZipInfo('link'); info.create_system=3
             info.external_attr=(stat.S_IFLNK|0o777)<<16
@@ -46,7 +46,7 @@ class LauncherTests(unittest.TestCase):
                 safe_extract(p,root/'out')
 
     def test_reject_case_collision_before_extract(self):
-        with tempfile.TemporaryDirectory(dir=Path(__file__).resolve().parent.parent) as d:
+        with tempfile.TemporaryDirectory() as d:
             root=Path(d); p=root/'bad.zip'
             with zipfile.ZipFile(p,'w') as z:
                 z.writestr('File.txt','a'); z.writestr('file.txt','b')
